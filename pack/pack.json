@@ -1,0 +1,54 @@
+{
+	"id": "africa",
+	"name": "Africa Map",
+	"title": "Africa Map",
+	"description": "Interactive, clickable map of the 54 countries of Africa. Colors, links and tooltips per country, with a visual editor, Gutenberg block and shortcode.",
+	"areaNoun": "country",
+	"areaNounPlural": "countries",
+	"minEngine": "1.2.6",
+	"product": "africa-map",
+	"prefix": "wpmp-africa-map",
+	"channels": [
+		"site",
+		"premium",
+		"wporg"
+	],
+	"slugs": {
+		"site": "interactive-africa-map",
+		"premium": "africa-map",
+		"wporg": "interactive-map-of-africa"
+	},
+	"names": {
+		"site": "Interactive Africa Map",
+		"premium": "Africa Map Premium",
+		"wporg": "Interactive Regional Map of Africa"
+	},
+	"demoUrl": "https://www.wpmapplugins.com/interactive-map-of-africa-wordpress-plugin.html",
+	"premiumUrl": "https://www.wpmapplugins.com/interactive-map-of-africa-wordpress-plugin.html",
+	"creditUrl": "https://www.wpmapplugins.com/interactive-map-of-africa-wordpress-plugin.html",
+	"tags": [
+		"map",
+		"africa map",
+		"african countries",
+		"interactive map",
+		"clickable map"
+	],
+	"changelog": [
+		{
+			"version": "3.1.3",
+			"all": [
+				"Rebuilt on the shared WP Map Plugins engine: 54 African countries (not the old 5 regions), new visual editor, drafts, block, Elementor widget, CSV/JSON import-export, and mobile tap behavior. Old regional settings and [afr_map] are not imported.",
+				"Shared engine 1.2.6 refresh and final map artwork; generated leader lines disabled."
+			]
+		}
+	],
+	"defaults": {
+		"fill": "#E0F3FF",
+		"hover": "#8FBEE8",
+		"border": "#6B8B9E",
+		"label": "#335577",
+		"labelHover": "#113E6B",
+		"lakes": "#66CCFF",
+		"inactive": "#EEEEEE"
+	}
+}
