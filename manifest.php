@@ -10,10 +10,10 @@ defined( 'ABSPATH' ) || exit;
 return array(
 	'product'     => 'africa-map',
 	'prefix'      => 'wpmp-africa-map',
-	'version'     => '3.1.4',
-	'engine'      => '1.2.7',
+	'version'     => '3.2.4',
+	'engine'      => '1.3.0',
 	'slug'        => 'interactive-map-of-africa',
-	'name'        => 'Africa Map - ORG',
+	'name'        => 'Africa Map',
 	'channel'     => 'wporg',
 	'tier'        => 'free',
 	'credit'      => 'off_by_default',
